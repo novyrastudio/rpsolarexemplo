@@ -1,3 +1,0 @@
-# Prévia: não rastrear
-User-agent: *
-Disallow: /
